@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Database and backups
+*.db
+*.sqlite
+*.sqlite3
+
+# PyCharm
+.idea/
